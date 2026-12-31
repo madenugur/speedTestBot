@@ -1,0 +1,5 @@
+result.csv
+daily.csv
+cron.log
+.env
+.DS_Store
